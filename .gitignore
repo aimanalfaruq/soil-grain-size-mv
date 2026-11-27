@@ -1,0 +1,7 @@
+# Large dataset & archives (exceeds GitHub 100MB limit)
+data/
+*.zip
+*.npz
+__pycache__/
+*.pyc
+.DS_Store
